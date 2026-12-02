@@ -129,7 +129,7 @@ In Antigravity:
 
 Antigravity finds your "Google Fitbit Air Challenge" ticket, summarises it and asks whether to start. Say yes. It follows the 3-phase lifecycle in `.agent/rules/`:
 1. Moves the ticket to **In Progress**, generates the *Google Fitbit Air Challenge* screen in Stitch and **stops for your approval** (Step 7).
-2. After approval: builds `campaign_router.py` (Nano Banana with the Fitbit Air reference render) and `templates/campaign.html`, deploys with `./deploy.sh`, and asks whether you're happy and want to close the ticket.
+2. After approval: builds `campaign_router.py` (Nano Banana with the Fitbit Air reference render) — supports both single-agent Phase 2 and Antigravity 2.0 `/swarm` parallel mode (`backend` + `frontend` + `verifier` workers) and `templates/campaign.html`, deploys with `./deploy.sh`, and asks whether you're happy and want to close the ticket.
 3. On your confirmation: comments the live URL on the ticket and moves it to **Done**.
 
 ## Step 7: Approve the Stitch UI
